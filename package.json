@@ -1,0 +1,20 @@
+{
+  "name": "portada-hl-ingenieros",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource-variable/big-shoulders-display": "^6.0.1",
+    "@fontsource-variable/geist": "^6.0.1",
+    "@fontsource-variable/geist-mono": "^6.0.1",
+    "fontkit": "^3.1.1",
+    "sharp": "^0.35.6",
+    "wawoff2": "^2.0.1"
+  }
+}
